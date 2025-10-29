@@ -1,0 +1,162 @@
+body {
+    background-color: #29293C;
+    color: white;
+    font-family: sans-serif;
+}
+
+.banner-row {
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-title {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.header-logo img {
+    height: 50px;
+}
+
+.selection-menu-container {
+  border: 2px solid #206EF3;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 10px;
+  color: white;
+}
+
+.selection-menu-cohort {
+    background-image: radial-gradient(
+        farthest-corner at 150% 75%,
+        #C2C2C6 0%,
+        #29293C 100%
+    );
+}
+
+.selection-menu-report {
+    background-image: radial-gradient(
+        farthest-corner at 150% -25%,
+        #C2C2C6 0%,
+        #29293C 100%
+    );
+}
+
+.main-panel {
+    padding: 10px;
+    background-color: #FFF;
+    color: #29293C;
+    border-radius: 5px;
+    max-height: 750px;
+    overflow-y: auto;
+}
+
+.report_status {
+    border-radius: 0px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 2px solid #29293C;
+    margin: 10px 10px 0px 10px;
+    padding: 20px;
+    border-bottom: none;
+}
+
+.report_table {
+    border-radius: 0px;
+    border: 2px solid  #29293C;
+    margin: 0px 10px 10px 10px;
+    padding: 20px;
+}
+
+details > summary {
+    cursor: pointer;
+    list-style: none;
+    outline: none;
+    padding: 10px;
+    background-color: #FFF;
+    color: #29293C;
+}
+
+details[open] > summary::after {
+    content: ' ▲';
+    float: right;
+}
+
+details > summary::after {
+    content: ' ▼';
+    float: right;
+}
+
+details {
+    margin-bottom: 15px;
+    border: 1px solid #2c3e50;
+}
+
+ul {
+  list-style: none; /* Reve default bullet points */
+  padding: 0;
+  margin: 0;
+  width: 100%; /* Make the list take full width */
+}
+
+li {
+  display: flex; /* Arrange items in a row */
+  align-items: center; /* Vertically align items in the center */
+  padding: 8px 15px; /* Add some padding inside each list item */
+  border-bottom: 1px solid #FFFFFF; /* Add a light border between items */
+}
+
+li:last-child {
+  border-bottom: none; /* Remove border from the last item */
+}
+
+li a {
+  text-decoration: none; /* Remove default link underline */
+  color: #206EF3; /* Set link text color */
+  flex-grow: 1; /* Allow the link to take up available space */
+  font-size: 14px; /* Adjust font size as needed */
+}
+
+/* Optional: Style the hover effect on the list items */
+li:hover {
+  background-color: #FFFFFF;
+  cursor: pointer; /* Change cursor to indicate it's clickable */
+}
+
+.nav-tabs {
+  background-color: transparent;
+  border: none;
+}
+
+.nav-tabs > li {
+  background-color: transparent;
+  border: none;
+}
+
+.nav-tabs > li > a {
+  display: inline-block;
+  border: 2px solid #FFFFFF;
+  border-radius: 0;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  margin-right: 2px;
+  padding: 8px 15px;
+  background-image: radial-gradient(
+    farthest-corner at -250% 75%,
+    #C2C2C6 0%,
+    #29293C 100%
+  );
+}
+
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:focus,
+.nav-tabs > li.active > a:hover {
+  background-color: #FFFFFF;
+  color: #292929;
+  border-color: #FFFFFF;
+  border: 2px solid #FFFFFF;
+  outline: none;
+  background-image: none;
+}
